@@ -160,7 +160,7 @@ export const content: Record<'fr' | 'en', PortfolioContent> = {
       cvUrl: '/assets/Rezgui_Amir_ING.pdf',
     },
     hero: {
-      eyebrow: 'Élève ingénieur · Ariana, Tunisie',
+      eyebrow: 'Élève ingénieur · El Menzah 6, Tunisie',
       name: { first: 'Amir', last: 'Rezgui' },
       tagline: "Élève ingénieur en génie logiciel, à la recherche d'un stage de fin d'études (PFE).",
       paragraph: "Je conçois des applications web, mobiles et IA avec React, TypeScript, Node.js, Spring Boot et Flutter.",
@@ -442,7 +442,7 @@ export const content: Record<'fr' | 'en', PortfolioContent> = {
       ],
     },
     footer: {
-      text: '© 2026 Amir Rezgui · Conçu à Ariana, Tunisie',
+      text: '© 2026 Amir Rezgui · Conçu à El Menzah 6, Tunisie',
       backToTop: 'Retour en haut',
     },
     chat: {
@@ -479,7 +479,7 @@ export const content: Record<'fr' | 'en', PortfolioContent> = {
       cvUrl: '/assets/Amir_Rezgui_ENG.pdf',
     },
     hero: {
-      eyebrow: 'Software Engineer · Ariana, Tunisia',
+      eyebrow: 'Software Engineer · El Menzah 6, Tunisia',
       name: { first: 'Amir', last: 'Rezgui' },
       tagline: 'Software engineering student, seeking a final-year internship (PFE).',
       paragraph: 'I build web, mobile, and AI applications with React, TypeScript, Node.js, Spring Boot, and Flutter.',
@@ -761,7 +761,7 @@ export const content: Record<'fr' | 'en', PortfolioContent> = {
       ],
     },
     footer: {
-      text: '© 2026 Amir Rezgui · Built in Ariana, Tunisia',
+      text: '© 2026 Amir Rezgui · Built in El Menzah 6, Tunisia',
       backToTop: 'Back to top',
     },
     chat: {
