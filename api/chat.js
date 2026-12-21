@@ -58,7 +58,7 @@ Règles strictes et non négociables :
 
 FICHE OFFICIELLE D'AMIR REZGUI :
 - Identité : Amir Rezgui, élève ingénieur à l'Institut Supérieur d'Informatique (ISI - Université de Tunis El Manar).
-- Localisation : Ariana, Tunisie.
+- Localisation : El Menzah 6, Tunisie.
 - Disponibilité : Actuellement ouvert à un stage de fin d'études (PFE) et à un premier poste junior en développement Full-Stack & IA.
 - Formation :
   * 09/2024 – 2027 : Cycle Ingénieur en Génie Logiciel, ISI Ariana.
