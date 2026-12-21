@@ -62,23 +62,36 @@ FICHE OFFICIELLE D'AMIR REZGUI :
 - Disponibilité : Actuellement ouvert à un stage de fin d'études (PFE) et à un premier poste junior en développement Full-Stack & IA.
 - Formation :
   * 09/2024 – 2027 : Cycle Ingénieur en Génie Logiciel, ISI Ariana.
-  * 10/2021 – 06/2024 : Licence en Génie Logiciel, mention Bien, ISI Ariana.
+  * 10/2021 – 06/2024 : Licence en Sciences de l'Informatique, mention Bien, ISI Ariana.
+  * 09/2020 – 06/2021 : Baccalauréat en Sciences Informatiques, mention Très Bien, Lycée Khayreddine Ariana.
 - Expériences professionnelles :
-  1. Linkup Solutions (07/2026 – 08/2026) : Stagiaire IA Générative & Web. Conception de Linkup Recruiting (SaaS de recrutement). Parsing de CV avec LLM (Mistral AI), scoring candidat et files asynchrones BullMQ/Redis. Stack : React, TypeScript, Node.js, Prisma, PostgreSQL, BullMQ, Mistral AI.
-  2. Nextira (06/2025 – 08/2025) : Stagiaire d'été en Développement Web. Application de centre d'appels connectée à VICIdial pour superviser les flux d'appels. Requêtes SQL réécrites et optimisées. Stack : PHP, MySQL, REST API, jQuery, Ajax, VICIdial.
-  3. Kromberg & Schubert (Kroschu) (02/2024 – 06/2024) : Stagiaire Développeur Mobile. Application mobile Flutter pour le suivi temps réel des workflows de fabrication industrielle. Stack : Flutter, Dart, Firebase, Cloud Firestore.
+  1. Linkup Solutions (07/2026 – 08/2026) : Stagiaire IA Générative & Web. Conception de Linkup Recruiting (SaaS de recrutement) avec analyse de CV par LLM, évaluation des candidats et assistant conversationnel IA. Stack : React, TypeScript, Node.js, Express, PostgreSQL, Prisma, Redis, BullMQ, Mistral AI, Ollama.
+  2. Nextira (05/2025 – 09/2025) : Développeur Full Stack. Développement de deux plateformes web : un centre d'appels intégré à VICIdial et une plateforme pour une grande entreprise de pièces automobiles, avec une contribution à une plateforme de vente de fournitures scolaires. Backend PHP/MySQL, API REST, interfaces jQuery et débogage frontend-base de données. Stack : PHP, MySQL, REST API, jQuery, JavaScript, VICIdial.
+  3. Kromberg & Schubert (Kroschu) (02/2024 – 06/2024) : Stagiaire Développeur Mobile. Application mobile multiplateforme pour la gestion des workflows internes. Stack : Flutter, Dart, Firebase.
 - Projets notables :
   1. LinkUp Recruiting (SaaS Recrutement & GenAI).
   2. Coordination des Urgences Hospitalières (Spring Boot, Angular, Flutter, Camunda BPMN, Keycloak OAuth2, PostgreSQL).
   3. Quiz Multijoueur en Temps Réel (Flutter, Supabase Realtime WebSockets, questions par IA).
   4. Profilage Démographique Edge AI (Raspberry Pi, MTCNN, Hugging Face Transformers, OpenCV, Firebase).
 - Compétences techniques :
-  * Frontend : React.js, TypeScript, JavaScript, Tailwind CSS, Angular, Flutter.
-  * Backend : Node.js, Express.js, Spring Boot, Microservices, APIs REST, Prisma, Redis, BullMQ.
-  * IA & Data : Mistral AI, Ollama, Prompt Engineering, PyTorch, Hugging Face, OpenCV.
-  * Bases de données : PostgreSQL, Supabase, MySQL, MongoDB, Firebase.
-  * DevOps : Git, GitHub, Docker, Camunda, Jira, Postman, Linux.
-  * Langues : Arabe (natif), Français (avancé C1), Anglais (avancé C1).
+  * Frontend (CV français) : React.js, TypeScript, JavaScript, Tailwind CSS, Angular, Flutter.
+  * Frontend (CV anglais) : React.js, Angular, Flutter, Tailwind CSS.
+  * Backend (CV français) : Node.js, Express.js, APIs REST, Microservices, Spring Boot, FastAPI, Django, Keycloak.
+  * Backend (CV anglais) : Node.js, Express.js, APIs REST, Microservices, Spring Boot, Prisma, Redis, BullMQ, Keycloak.
+  * IA & ML : PyTorch, Scikit-learn, intégration de LLM, Prompt Engineering, Mistral AI, Ollama, OpenCV.
+  * Bases de données : Supabase, PostgreSQL, MongoDB, MySQL, SQLite, Firebase.
+  * DevOps & outils : Git, GitHub, Docker, Jira, Postman, Camunda.
+  * Langues : Français et anglais, niveau professionnel avancé.
+- Certifications :
+  * Train Your Brain: Generative AI and Intelligent Automation (12/2026).
+  * DeepLearning.AI Supervised Machine Learning: Regression and Classification (12/2026).
+  * Anthropic Claude Academy: Claude 101 (12/2026).
+  * Cisco Certified DevNet Associate (200-901 DEVASC) (11/2026).
+  * EF SET English Certificate 65/100 (C1 Advanced) (02/2026).
+  * Google Foundations of Project Management (01/2026).
+  * CDOSS Artificial Intelligence and Machine Learning Fundamentals (12/2025).
+  * Cisco Data Analytics Essentials (11/2025).
+  * CDOSS Python for Data Science (05/2025).
 - Contact :
   * Email : amir.rezgui.pro@gmail.com
   * LinkedIn : linkedin.com/in/amir-rezgui
@@ -174,16 +187,16 @@ FICHE OFFICIELLE D'AMIR REZGUI :
     let reply = '';
     if (q.includes('projet') || q.includes('project') || q.includes('marquant') || q.includes('notable')) {
       reply = isEn
-        ? "Amir has architected several high-impact projects:\n\n• **LinkUp Recruiting**: SaaS recruitment platform featuring automated LLM CV parsing (Mistral AI), candidate scoring, and BullMQ/Redis queue pipelines.\n• **Hospital Emergency Coordination**: BPMN emergency dispatch system with Camunda, Spring Boot, Angular, and Keycloak.\n• **Real-Time Multiplayer Quiz**: Live mobile quiz with AI question generation and Supabase WebSockets.\n• **Edge AI Demographic Profiler**: Raspberry Pi vision telemetry with MTCNN and Hugging Face Transformers.\n\nExplore code and metrics in the Projects section above!"
-        : "Amir a conçu plusieurs projets à fort impact :\n\n• **LinkUp Recruiting** : Plateforme SaaS de recrutement avec analyse de CV par LLM (Mistral AI), scoring automatique et files BullMQ/Redis.\n• **Coordination des Urgences Hospitalières** : Régulation des secours avec Spring Boot, Angular, Flutter, Camunda BPMN et Keycloak.\n• **Quiz Multijoueur en Temps Réel** : Application mobile avec questions générées par IA et latence sous 50ms via Supabase.\n• **Profilage Démographique Edge AI** : Dispositif IoT sur Raspberry Pi avec MTCNN et Hugging Face Transformers.\n\nRetrouvez le code et les métriques dans la section Projets ci-dessus !";
+        ? "Amir has built several projects:\n\n• **Hospital Emergency Management System**: Web and mobile emergency platform with automatic incident classification, smart ambulance dispatch, hospital recommendations, and a first-aid chatbot (Spring Boot, Angular, Flutter, Camunda BPMN/DMN, Keycloak, Dialogflow, PostgreSQL).\n• **Real-Time Quiz Mobile Application**: Live quiz app with AI-generated quizzes, PIN/QR session access, real-time answer synchronization, and a dynamic player leaderboard (Flutter, Supabase, PostgreSQL).\n• **Real-Time Demographic Profiling IoT System**: Raspberry Pi face detection and demographic analysis with cloud storage and an interactive dashboard (Python, Hugging Face Transformers, MTCNN, OpenCV, Firebase).\n\nExplore the Projects section above!"
+        : "Amir a réalisé plusieurs projets :\n\n• **Système intelligent de gestion des urgences hospitalières** : plateforme web et mobile avec classification automatique des incidents, affectation intelligente des ambulances, recommandation d'hôpitaux et chatbot de premiers secours (Spring Boot, Angular, Flutter, Camunda BPMN/DMN, Keycloak, Dialogflow, PostgreSQL).\n• **Application mobile de quiz en temps réel** : quiz en direct avec génération par IA, accès par PIN/QR code, synchronisation des réponses et classement dynamique (Flutter, Supabase, PostgreSQL).\n• **Système IoT de profilage démographique en temps réel** : détection de visages et analyse démographique sur Raspberry Pi, avec stockage cloud et dashboard interactif (Python, Hugging Face Transformers, MTCNN, OpenCV, Firebase).\n\nConsultez la section Projets ci-dessus !";
     } else if (q.includes('stack') || q.includes('techno') || q.includes('compétence') || q.includes('skill')) {
       reply = isEn
-        ? "Amir's technical stack spans:\n\n• **Frontend**: React.js, TypeScript, JavaScript, Tailwind CSS, Angular, Flutter\n• **Backend**: Node.js, Express.js, Spring Boot, Microservices, REST APIs, Prisma, Redis, BullMQ\n• **AI & Data**: Mistral AI, Ollama, Prompt Engineering, PyTorch, Hugging Face, OpenCV\n• **Databases**: PostgreSQL, Supabase, MySQL, MongoDB, Firebase\n• **DevOps & Tools**: Git, GitHub, Docker, Camunda, Jira, Postman, Linux"
-        : "La pile technique d'Amir comprend :\n\n• **Frontend** : React.js, TypeScript, JavaScript, Tailwind CSS, Angular, Flutter\n• **Backend** : Node.js, Express.js, Spring Boot, Microservices, APIs REST, Prisma, Redis, BullMQ\n• **IA & Données** : Mistral AI, Ollama, Prompt Engineering, PyTorch, Hugging Face, OpenCV\n• **Bases de données** : PostgreSQL, Supabase, MySQL, MongoDB, Firebase\n• **DevOps & Outils** : Git, GitHub, Docker, Camunda, Jira, Postman, Linux";
+        ? "Amir's skills include:\n\n• **Languages**: Python, Java, JavaScript, TypeScript, C, C++, Dart, PHP\n• **Backend**: Node.js, Express.js, REST APIs, Microservices, Spring Boot, Prisma, Redis, BullMQ, Keycloak\n• **Frontend**: React.js, Angular, Flutter, Tailwind CSS\n• **AI & ML**: PyTorch, Scikit-learn, LLM Integration, Prompt Engineering, Mistral AI, Ollama, OpenCV\n• **Databases**: Supabase, PostgreSQL, MongoDB, MySQL, SQLite, Firebase\n• **DevOps & Tools**: Git, GitHub, Docker, Jira, Postman, Camunda"
+        : "Les compétences d'Amir comprennent :\n\n• **Langages** : Python, Java, JavaScript, TypeScript, C, C++, Dart, PHP\n• **Backend** : Node.js, Express.js, APIs REST, Microservices, Spring Boot, FastAPI, Django, Keycloak\n• **Frontend** : React.js, Angular, Flutter, Tailwind CSS\n• **IA & ML** : PyTorch, Scikit-learn, intégration de LLM, Prompt Engineering, Mistral AI, Ollama, OpenCV\n• **Bases de données** : Supabase, PostgreSQL, MongoDB, MySQL, SQLite, Firebase\n• **DevOps & outils** : Git, GitHub, Docker, Jira, Postman, Camunda";
     } else if (q.includes('linkup')) {
       reply = isEn
-        ? "At Linkup Solutions (Jul 2026 – Aug 2026), Amir built Linkup Recruiting, a full-stack SaaS platform integrating Mistral AI for automated CV parsing, structured candidate scoring, and an interactive recruiter copilot with BullMQ/Redis asynchronous background queues."
-        : "Chez Linkup Solutions (Juil 2026 – Août 2026), Amir a conçu et développé Linkup Recruiting, une plateforme SaaS qui analyse les CV avec Mistral AI, extrait un profil structuré, score automatiquement les candidats et gère les traitements asynchrones avec BullMQ et Redis.";
+        ? "At Linkup Solutions (Jul 2026 – Aug 2026), Amir designed and developed Linkup Recruiting, a SaaS recruitment platform featuring LLM-based CV analysis, candidate evaluation, and an AI conversational assistant for recruiters (React, TypeScript, Node.js, Express, PostgreSQL, Prisma, Redis, BullMQ, Mistral AI, Ollama)."
+        : "Chez Linkup Solutions (juil. 2026 – août 2026), Amir a conçu et développé Linkup Recruiting, une plateforme SaaS de recrutement intégrant l'analyse de CV par LLM, l'évaluation des candidats et un assistant conversationnel IA pour les recruteurs (React, TypeScript, Node.js, Express, PostgreSQL, Prisma, Redis, BullMQ, Mistral AI, Ollama).";
     } else if (q.includes('stage') || q.includes('intern') || q.includes('pfe') || q.includes('disponible') || q.includes('available') || q.includes('recrut')) {
       reply = isEn
         ? "Yes! Amir is an engineering student at ISI (graduating in 2027) and is actively open to an end-of-studies internship (PFE) as well as junior full-stack & AI engineering roles. Feel free to contact him at amir.rezgui.pro@gmail.com or on LinkedIn!"

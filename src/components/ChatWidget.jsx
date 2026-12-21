@@ -58,8 +58,8 @@ export const ChatWidget = () => {
 
     if (q.includes('stack') || q.includes('techno') || q.includes('tech') || q.includes('compétence') || q.includes('skill')) {
       return isFr
-        ? "La pile technique d'Amir Rezgui s'articule autour de :\n\n• **Frontend** : React, TypeScript, Tailwind CSS, Angular, Flutter, JavaScript (ES6+)\n• **Backend** : Node.js, Express, Spring Boot, Microservices, APIs REST, Prisma, Redis, BullMQ\n• **IA & Data** : Mistral AI, Ollama, Prompt Engineering, PyTorch, Hugging Face, OpenCV\n• **Bases de données** : PostgreSQL, Supabase, MySQL, MongoDB, Firebase\n• **DevOps & Outils** : Docker, Git, GitHub, Camunda, Jira, Postman, Linux"
-        : "Amir's technical toolkit comprises:\n\n• **Frontend**: React, TypeScript, Tailwind CSS, Angular, Flutter, JavaScript (ES6+)\n• **Backend**: Node.js, Express, Spring Boot, Microservices, REST APIs, Prisma, Redis, BullMQ\n• **AI & Data**: Mistral AI, Ollama, Prompt Engineering, PyTorch, Hugging Face, OpenCV\n• **Databases**: PostgreSQL, Supabase, MySQL, MongoDB, Firebase\n• **DevOps & Tools**: Docker, Git, GitHub, Camunda, Jira, Postman, Linux";
+        ? "Les compétences d'Amir comprennent :\n\n• **Langages** : Python, Java, JavaScript, TypeScript, C, C++, Dart, PHP\n• **Backend** : Node.js, Express.js, APIs REST, microservices, Spring Boot, FastAPI, Django, Keycloak\n• **Frontend** : React.js, Angular, Flutter, Tailwind CSS\n• **IA & ML** : PyTorch, Scikit-learn, intégration de LLM, Prompt Engineering, Mistral AI, Ollama, OpenCV\n• **Bases de données** : Supabase, PostgreSQL, MongoDB, MySQL, SQLite, Firebase\n• **DevOps & outils** : Git, GitHub, Docker, Jira, Postman, Camunda"
+        : "Amir's skills include:\n\n• **Languages**: Python, Java, JavaScript, TypeScript, C, C++, Dart, PHP\n• **Backend**: Node.js, Express.js, REST APIs, microservices, Spring Boot, Prisma, Redis, BullMQ, Keycloak\n• **Frontend**: React.js, Angular, Flutter, Tailwind CSS\n• **AI & ML**: PyTorch, Scikit-learn, LLM integration, Prompt Engineering, Mistral AI, Ollama, OpenCV\n• **Databases**: Supabase, PostgreSQL, MongoDB, MySQL, SQLite, Firebase\n• **DevOps & Tools**: Git, GitHub, Docker, Jira, Postman, Camunda";
     }
 
     if (q.includes('stage') || q.includes('intern') || q.includes('disponible') || q.includes('available') || q.includes('recrut') || q.includes('hire') || q.includes('pfe') || q.includes('opportunit')) {
@@ -70,8 +70,8 @@ export const ChatWidget = () => {
 
     if (q.includes('isi') || q.includes('etude') || q.includes('études') || q.includes('education') || q.includes('diplome') || q.includes('diplôme') || q.includes('formation')) {
       return isFr
-        ? "Amir prépare son diplôme national d'ingénieur en développement logiciel à l'ISI (Institut Supérieur d'Informatique - Université de Tunis El Manar). Auparavant, il y a validé sa Licence en Génie Logiciel avec la Mention Bien."
-        : "Amir is completing his Software Engineering Degree at the Higher Institute of Computer Science (ISI - UTM). He previously graduated with a Bachelor's Degree in Software Engineering with Honors (Bien).";
+        ? "Amir prépare son diplôme d'ingénieur en génie logiciel à l'ISI Ariana (depuis septembre 2024). Il a obtenu une Licence en Sciences de l'Informatique avec mention Bien (2021–2024) et un baccalauréat en Sciences Informatiques avec mention Très Bien (2020–2021)."
+        : "Amir is pursuing a Software Engineering Degree at ISI Ariana (since September 2024). He earned a Bachelor's Degree in Computer Science with High Honors (2021–2024) and a Baccalaureate in Computer Science with High Honors (2020–2021).";
     }
 
     if (q.includes('linkup')) {
